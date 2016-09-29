@@ -24,6 +24,6 @@ Tous les fichiers relatifs à la conception du projet ainsi qu'à l'administrati
 | MongoDB | [Website](https://www.mongodb.com/) | 29.09.2016 |
 | Angular | [Website](https://angularjs.org/) | 29.09.2016 |
 | DjangoxMongoDB| [This](http://staltz.com/djangoconfi-mongoengine/#/4) & [That](http://django-mongodb-engine.readthedocs.io/en/latest/tutorial.html) &  [This too](https://www.ibm.com/developerworks/library/os-django-mongo/)| 29.09.2016 |
-| REST Mastering| [This](https://danpalmer.me/blog/your-api-is-not-restful) & [That](http://martinfowler.com/articles/richardsonMaturityModel.html) | 29.09.2016 |
+| REST Mastering| [Good REST](https://danpalmer.me/blog/your-api-is-not-restful) & [Maturity Levels](http://martinfowler.com/articles/richardsonMaturityModel.html) | 29.09.2016 |
 
 
