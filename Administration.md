@@ -1,6 +1,6 @@
 Tous les fichiers relatifs à la conception du projet ainsi qu'à l'administration.
 
-| Type | Fichier | Dernières màj |
+| Type | Fichier | Dernière màj |
 | ------------- |-------------|-----------|
 | Planification  | [Planification_Snapventure.xlsx](https://drive.google.com/open?id=0B4caKzHyu-yTSEFnVS1jeWhGQm8) | 29.09.2016 |
 | Cahier des charges | [P3CDC_Ducommun](https://drive.google.com/open?id=0B4caKzHyu-yTZkw1SEVSdmlpM00) | 29.09.2016 |
