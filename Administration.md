@@ -15,3 +15,15 @@ Tous les fichiers relatifs à la conception du projet ainsi qu'à l'administrati
 | ------------- |-------------|-----------|
 | Schéma de fonctionnement| [Image Schéma Fonctionnement](https://drive.google.com/open?id=0B4caKzHyu-yTekN6N2hjd1NldTA) | 29.09.2016 |
 | Use Case détaillé | [Image Schéma Use Case](https://drive.google.com/open?id=0B4caKzHyu-yTOTJpR1dJMDVEdW8) | 29.09.2016 |
+
+## Références & outils
+| Type | Lien | Visité le |
+| ------------- |-------------|-----------|
+| Django | [Website](https://www.djangoproject.com/) | 29.09.2016 |
+| Django REST Framework | [Website](http://www.django-rest-framework.org/) | 29.09.2016 |
+| MongoDB | [Website](https://www.mongodb.com/) | 29.09.2016 |
+| Angular | [Website](https://angularjs.org/) | 29.09.2016 |
+| DjangoxMongoDB| [This](http://staltz.com/djangoconfi-mongoengine/#/4) & [That](http://django-mongodb-engine.readthedocs.io/en/latest/tutorial.html) &  [This too](https://www.ibm.com/developerworks/library/os-django-mongo/)| 29.09.2016 |
+| REST Mastering| [This](https://danpalmer.me/blog/your-api-is-not-restful) & [That](http://martinfowler.com/articles/richardsonMaturityModel.html) | 29.09.2016 |
+
+
