@@ -7,7 +7,7 @@
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
 | 09:15-10:30 | Entretien avec M. Grunenwald et discussion sur la suite des événements | - |
-| 10:45-12:00 | Mise en place du git, écriture du JT dans le wiki, documentation Django/REST/MongoDB | - |
+| 10:45-12:00 | Mise en place du git, ajout du JT et des liens & références dans le wiki, documentation Django/REST/MongoDB. Création d'un squelette de rapport (rapport à trous) | - |
 
 Objectif suivant : Documentation technologique / Conception interfaces graphiques / Conception DB
 
