@@ -9,6 +9,8 @@
 | 09:15-10:30 | Entretien avec M. Grunenwald et discussion sur la suite des événements | - |
 | 10:45-12:00 | Mise en place du git, écriture du JT dans le wiki, documentation Django/REST/MongoDB | - |
 
+Objectif suivant : Documentation technologique / Conception interfaces graphiques / Conception DB
+
 ## 28.09.2016
 
 | Heures        | Tâche          | Commentaire  |
@@ -17,5 +19,10 @@
 
 ## 22.09.2016
 
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 08:00-10:30 | Accueil sur le site de Saint-Imier, premier entretient avec M. Grunenwald pour présentation des objectifs | - |
+| 10:30-12:00 | Création du projet sur Github, création d'un JT sur Excel | Idée Excel abandonnée pour git |
 
+Objectif suivant : Choix des technologies et planification Gantt
 
