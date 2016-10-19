@@ -1,6 +1,14 @@
 ## 13.10.2016
 
-## 06.10.2016
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 17:00-19:00 | Croquis papier des interfaces d'administration (création de parcours). | - |
+
+## 12.10.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 18:00-20:00 | Conception schéma base de données. Utilisation et essais asvec MongoDB en ligne de commandes. | - |
 
 ## 29.09.2016
 
