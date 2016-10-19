@@ -8,7 +8,7 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 18:00-20:00 | Conception schéma base de données. Utilisation et essais asvec MongoDB en ligne de commandes. | - |
+| 18:00-20:00 | Conception schéma base de données. Utilisation et essais asvec MongoDB en ligne de commandes. | http://blog.mongodb.org/post/87200945828/6-rules-of-thumb-for-mongodb-schema-design-part-1 |
 
 ## 29.09.2016
 
