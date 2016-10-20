@@ -31,3 +31,5 @@ http://blog.mongodb.org/post/87200945828/6-rules-of-thumb-for-mongodb-schema-des
 
 https://www.youtube.com/watch?v=0ws3oIyqieY
 
+https://docs.mongodb.com/manual/core/data-modeling-introduction/
+
