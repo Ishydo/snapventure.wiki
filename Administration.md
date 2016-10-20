@@ -29,3 +29,5 @@ Tous les fichiers relatifs à la conception du projet ainsi qu'à l'administrati
 à ajouter
 http://blog.mongodb.org/post/87200945828/6-rules-of-thumb-for-mongodb-schema-design-part-1
 
+https://www.youtube.com/watch?v=0ws3oIyqieY
+
