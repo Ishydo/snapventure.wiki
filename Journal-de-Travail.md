@@ -10,6 +10,7 @@
 * pip install django
 * pip install mysqlclient
 * pip install djangorestframework
+* pip install Pillow
 * -> https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04
 * -> http://www.django-rest-framework.org/tutorial/quickstart/
 
