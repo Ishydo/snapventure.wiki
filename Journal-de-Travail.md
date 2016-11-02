@@ -1,3 +1,9 @@
+## 2.10.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 19:00-20:00 |Création des modèles de l'application. Premières migrations. Création d'un parcours de base via l'admin par défaut de Django. | Il faut maintenant tester les différents cas de figure d'un parcours avec les données entrées "à la main". |
+
 ## 1.10.2016
 
 | Heures        | Tâche          | Commentaire  |
