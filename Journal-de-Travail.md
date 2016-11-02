@@ -2,7 +2,13 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 19:00-20:00 |Création des modèles de l'application. Premières migrations. Création d'un parcours de base via l'admin par défaut de Django. | Il faut maintenant tester les différents cas de figure d'un parcours avec les données entrées "à la main". |
+| 19:00-20:00 |Création des modèles de l'application. Premières migrations. Création d'un parcours de base via l'admin par défaut de Django. Correction et migration pour les quelques champs qui peuvent rester vides. | Il faut maintenant tester les différents cas de figure d'un parcours avec les données entrées "à la main". |
+
+* django-admin startapp snapventure
+* création des modèles dans snapventure/models.py
+* configuration de l'admin dans snapventure/admin.py
+* django manage.py makemigrations
+* django manage.py migrate
 
 ## 1.10.2016
 
