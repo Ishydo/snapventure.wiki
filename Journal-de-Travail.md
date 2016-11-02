@@ -9,6 +9,8 @@
 * configuration de l'admin dans snapventure/admin.py
 * django manage.py makemigrations
 * django manage.py migrate
+* python manage.py runserver
+* --> localhost:8000/snapventure/api/v1/[journey / step / type / scan]
 
 ## 1.10.2016
 
