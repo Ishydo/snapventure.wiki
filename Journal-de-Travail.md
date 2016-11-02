@@ -19,7 +19,10 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 17:00-19:00 | Utilisation de l'app django : **djangorestframework** pour la mise en place de l'interface REST. Fonctionne du premier coup, comme sur des roulettes. Tentative de liaison entre django et la DB Mongo. **C'est à ce jour incompatible.** Il existe des apps django qui font le lien mais elles sont basées sur _django-nonrel_ qui ne supporte pas les dernières release de Django (-> 1.5 vs 1.10). Premier faux-pas. J'avais vu qu'il existait une possibilité de lien entre NoSQL et Django mais je n'avais pas contrôlé les versions. Je ferai des double-check à partir de maintenant. Je vais donc (à contrecoeur) laisser tomber mongoDB et revenir sur un schéma classique SQL (MySQL) **officiellement** supporté par Django.  | http://stackoverflow.com/questions/32256173/django-1-8-and-mongodb & https://github.com/django-nonrel |
+| 17:00-19:00 | Utilisation de l'app django : **djangorestframework** pour la mise en place de l'interface REST. Fonctionne du premier coup, comme sur des roulettes. Tentative de liaison entre django et la DB Mongo. **C'est à ce jour incompatible.** Il existe des apps django qui font le lien mais elles sont basées sur _django-nonrel_ qui ne supporte pas les dernières release de Django (-> 1.5 vs 1.10). Premier faux-pas. J'avais vu qu'il existait une possibilité de lien entre NoSQL et Django mais je n'avais pas contrôlé les versions. Je ferai des double-check à partir de maintenant. Je vais donc (à contrecoeur) laisser tomber mongoDB et revenir sur un schéma classique SQL (MySQL) **officiellement** supporté par Django.
+*this
+*is
+* a test  | http://stackoverflow.com/questions/32256173/django-1-8-and-mongodb & https://github.com/django-nonrel |
 
 ## 23.10.2016
 
