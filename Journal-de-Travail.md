@@ -9,7 +9,7 @@
 * pip install mysqlclient
 * pip install djangorestframework
 * -> https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04
-* -> http://www.django-rest-framework.org/tutorial/quickstart/ | Les choses sérieuses peuvent commencer. Les différents choix pour le couple django/mysql https://stackoverflow.com/questions/4960048/python-3-and-mysql/25724855#25724855https://stackoverflow.com/questions/4960048/python-3-and-mysql/25724855#25724855 J'ai opté pour la solution recommandée par la doc django. |
+* -> http://www.django-rest-framework.org/tutorial/quickstart/ | Les choses sérieuses peuvent commencer. Les différents choix pour le couple django/mysql. J'ai opté pour la solution recommandée par la doc django. |
 
 
 
