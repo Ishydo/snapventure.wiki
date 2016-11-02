@@ -2,7 +2,7 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 19:00-20:00 |Création des modèles de l'application. Premières migrations. Création d'un parcours de base via l'admin par défaut de Django. Correction et migration pour les quelques champs qui peuvent rester vides. | Il faut maintenant tester les différents cas de figure d'un parcours avec les données entrées "à la main". |
+| 19:00-20:00 |Création des modèles de l'application. Premières migrations. Création d'un parcours de base via l'admin par défaut de Django. Correction et migration pour les quelques champs qui peuvent rester vides. | Il faut maintenant tester les différents cas de figure d'un parcours avec les données entrées "à la main". **Réflexion** : pour le qrcode, enregistrer l'image comme fichier, en base64 ou BLOB dans DB ou générer quand nécessaire ? **Décision** : générer le qrcode quand nécessaire. Pas top d'enregistrer toutes les images de qrcodes générés pour toutes les steps, mauvaise pratique de sauver en BLOB ou Base64 dans la DB, surtout si cela peut-être évité. |
 
 * django-admin startapp snapventure
 * création des modèles dans snapventure/models.py
