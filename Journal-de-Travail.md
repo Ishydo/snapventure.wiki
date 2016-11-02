@@ -2,7 +2,10 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 18:00-19:00 | Setup de l'environnement définitif de travail avec mysql. * virtualenv env
+| 18:00-19:00 | Setup de l'environnement définitif de travail avec mysql.
+***
+
+* virtualenv env
 * source env/bin/activate
 * pip install django
 * pip install mysqlclient
