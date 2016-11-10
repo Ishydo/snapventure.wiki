@@ -2,13 +2,13 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 8:15-11:30 | Disucssion avec M. Grunenwald, la question de la récupération du dernier code à scanner dans un parcours se pose. Je pense ajouter un état aux scans qui permettront de savoir si l'une des étapes parentes a été scannée et est ok. 
+| 8:15-11:30 | Disucssion avec M. Grunenwald, la question de la récupération du dernier code à scanner dans un parcours se pose. Je pense ajouter un état aux scans qui permettront de savoir si l'une des étapes parentes a été scannée et est ok. | |
 
 En résumé lors du scan d'une étape : 
-Si l'utilisateur n'est pas authentifié -> Demande d'authentifiaction, sinon
-Si le parcours n'est pas commencé -> Envoyer sur la page de démarrage du parcours, sinon
-Si le parcours est commencé, mais que l'une ou plusieurs des étapes a/ont été sautée/s : message et renvoyer sur la première étape manquante, sinon
-Si toutes les étapes précédentes ont été scannées en état ok : afficher le contenu de l'étape et envoyer sur la suivante.  | |
+* Si l'utilisateur n'est pas authentifié -> Demande d'authentifiaction, sinon
+* Si le parcours n'est pas commencé -> Envoyer sur la page de démarrage du parcours, sinon
+* Si le parcours est commencé, mais que l'une ou plusieurs des étapes a/ont été sautée/s : message et renvoyer sur la première étape manquante, sinon
+* Si toutes les étapes précédentes ont été scannées en état ok : afficher le contenu de l'étape et envoyer sur la suivante.  
 
 ## 9.11.2016
 
