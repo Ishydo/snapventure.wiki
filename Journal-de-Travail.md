@@ -2,7 +2,7 @@
 
 | Heures        | Tâche          | Commentaire  |
 | ------------- |-------------| -----|
-| 8:15-11:30 | Disucssion avec M. Grunenwald, la question de la récupération du dernier code à scanner dans un parcours se pose. Je pense ajouter un état aux scans qui permettront de savoir si l'une des étapes parentes a été scannée et est ok. | Les tests unitaires django peuvent être une bonne chose (recommandé). Les éléments fixes de base comme les états de scan devront être ajoutés dans le fichier de seed. |
+| 8:15-11:30 | Disucssion avec M. Grunenwald, la question de la récupération du dernier code à scanner dans un parcours se pose. Je pense ajouter un état aux scans qui permettront de savoir si l'une des étapes parentes a été scannée et est ok. | Les tests unitaires django peuvent être une bonne chose (recommandé). Les éléments fixes de base comme les états de scan devront être ajoutés dans le fichier de seed. Pour faire les queries de test (création + récupération) https://docs.djangoproject.com/en/1.10/topics/db/queries/ |
 
 En résumé lors du scan d'une étape : 
 * Si l'utilisateur n'est pas authentifié -> Demande d'authentifiaction, sinon
