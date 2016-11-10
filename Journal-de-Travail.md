@@ -1,3 +1,15 @@
+## 9.11.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 21:00-22:00 | Insertion de données fictives à la main dans la base de données pour test manuel d'un parcours et des différents cas de figures lors de la réalisation d'un parcours (scan et parcours non commencé, scan et steps précédentes pas toutes scannées, scan correct, ...) | |
+
+## 8.11.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 19:00-20:00 | Retouche des modèles pour être "graph ready" -> création d'une table Edges contenant les relations entre les noeuds (steps) en tant que paires parent/enfant. | |
+
 ## 2.10.2016
 
 | Heures        | Tâche          | Commentaire  |
