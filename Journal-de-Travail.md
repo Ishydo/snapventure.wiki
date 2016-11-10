@@ -11,7 +11,7 @@ En résumé lors du scan d'une étape :
 * Si toutes les étapes précédentes ont été scannées en état ok : afficher le contenu de l'étape et envoyer sur la suivante.  
 
 On détermine si le contenu d'une étape peut être affiché **si toutes les étapes parentes ont été scannées avec l'état ok.** (Cela ne fonctionne que pour les parcours en ligne droite). Pour convenir à un modèle en graphe, il faudrait déterminer tous les chemins possible et tester pour chacun si tous les noeuds ont été scannés : 
-https://www.python.org/doc/essays/graphs/
+https://www.python.org/doc/essays/graphs/ (voir fonction find all paths).
 
 ## 9.11.2016
 
