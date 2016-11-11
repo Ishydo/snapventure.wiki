@@ -1,3 +1,7 @@
+Création d'une fixture pour avoir des données de test facilement utilisable avec l'app (4 users, 1 parcours de 5 étapes et des scans variés).
+
+https://docs.djangoproject.com/en/1.10/howto/initial-data/
+
 ## 10.11.2016
 
 | Heures        | Tâche          | Commentaire  |
