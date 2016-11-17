@@ -1,3 +1,6 @@
+ou mini app native android?
+https://github.com/zxing/zxing
+
 Ionic barcode scanner
 https://www.thepolyglotdeveloper.com/2016/02/add-barcode-scanning-functionality-to-your-ionic-2-app/
 https://ionicframework.com/docs/v2/native/barcode-scanner/
