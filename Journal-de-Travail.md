@@ -1,6 +1,10 @@
 17.11.2016
 mise en place pour push initial:  fichier .env avec clés, noms, accès et debug mode. génération de requirements.txt pour l'installation des dépendances. Edition des documents sur le git, rédaction du rapport.
 
+seedvsfixtures
+http://stackoverflow.com/questions/25818899/what-is-the-difference-between-rake-dbseed-and-rake-dbfixturesload
+http://stackoverflow.com/questions/29138077/rails-fixtures-vs-seeds
+
 ou mini app native android? à décider
 https://github.com/zxing/zxing
 
