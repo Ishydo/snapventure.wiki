@@ -1,3 +1,15 @@
+## 23.11.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 16:00-18:00 | Ajout de la fonctionnalité d'authentification avec tokens de django-rest-framework. La méthode du token semble être adaptée à une utilisation client-serveur basique. _[Token authentication is appropriate for client-server setups, such as native desktop and mobile clients.](http://www.django-rest-framework.org/api-guide/authentication/)_ | Un endpoint de l'API nécessitant l'username et le password (/api/v1/api-token-auth) renverra le token qui devra être intégré à l'entête de toutes les prochaines requêtes pour passer les contrôles. |
+
+## 22.11.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 13:00-15:00 | Petit setup réseau local avec VM pour test des appels sur l'API en conditions "réelles". Documentation sur les possibilités pour appels à API sur Android. [Spring](http://projects.spring.io/spring-android/) et [Retrofit](https://square.github.io/retrofit/) semblent être intéressants. Je me penche vers Retrofit pour sa facilité de mise en place. Après implémentation, les appels de base vers leur API de démo fonctionne, reste à faire la même chose sur l'API snapventure.   | |
+
 ## 18.11.2016
 
 | Heures        | Tâche          | Commentaire  |
