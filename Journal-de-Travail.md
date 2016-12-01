@@ -1,22 +1,16 @@
-17.11.2016
-mise en place pour push initial:  fichier .env avec clés, noms, accès et debug mode. génération de requirements.txt pour l'installation des dépendances. Edition des documents sur le git, rédaction du rapport.
+## 18.11.2016
 
-seedvsfixtures
-http://stackoverflow.com/questions/25818899/what-is-the-difference-between-rake-dbseed-and-rake-dbfixturesload
-http://stackoverflow.com/questions/29138077/rails-fixtures-vs-seeds
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 19:00-21:00 | Lancement d'Androïd Studio pour comparer la faisabilité rapide d'une mini-app pour tester l'API. Sans efforts, je fais fonctionner un scan de barcode + qrcode efficace. Je vais donc privilégier une application native dans un premier temps avant d'éventuellement repasser sur une webapp.  | **Scanner de qrcode sur Android** : par défaut, zxing nécessite l'installation de leur app de scan pour permettre de scanner dans sa propre application https://github.com/zxing/zxing 👎 Après quelques recherches, je trouve une version _embedded_ de la chose qui conviendra parfaitement : https://github.com/journeyapps/zxing-android-embedded |
 
-ou mini app native android? à décider
-https://github.com/zxing/zxing
+## 17.11.2016
 
-Ionic barcode scanner
-https://www.thepolyglotdeveloper.com/2016/02/add-barcode-scanning-functionality-to-your-ionic-2-app/
-https://ionicframework.com/docs/v2/native/barcode-scanner/
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 8:15-11:30 | Création d'une **fixture** pour permettre le remplissage pour tests de la base de données. Contient 4 utilisateurs, 1 parcours de 5 étapes et des scans variés. Mise en place angular+ionic pour création d'une petite application de test cross platform ready. **Mise en place pour push initial** :  fichier .env avec clés, noms, accès et debug mode. génération de requirements.txt pour l'installation des dépendances. **Édition des documents sur le git**, rédaction du rapport. | **Fixture** : https://docs.djangoproject.com/en/1.10/howto/initial-data/ la différence entre fixtures & seeds : fixtures prévues pour les données de test et seeds pour les données vitales au fonctionnement de l'app (initialiement). [ici](http://stackoverflow.com/questions/29138077/rails-fixtures-vs-seeds) et [là](http://stackoverflow.com/questions/25818899/what-is-the-difference-between-rake-dbseed-and-rake-dbfixturesload
+) **WebApp** : Je commence déjà à perdre beaucoup de temps dans l'installation / configuration 👎 . J'hésite à me pencher plutôt vers une petite application native pour effectuer mes tests. **Ionic Barcode** https://www.thepolyglotdeveloper.com/2016/02/add-barcode-scanning-functionality-to-your-ionic-2-app/ et https://ionicframework.com/docs/v2/native/barcode-scanner/ |
 
-----
-
-Création d'une fixture pour avoir des données de test facilement utilisable avec l'app (4 users, 1 parcours de 5 étapes et des scans variés).
-
-https://docs.djangoproject.com/en/1.10/howto/initial-data/
 
 ## 10.11.2016
 
