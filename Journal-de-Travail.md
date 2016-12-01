@@ -1,3 +1,9 @@
+## 01.12.2016
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 09:30-11:30 | Discussion de l'avancée avec M. Grunenwald. L'idée d'une application fonctionnelle hors-ligne (ré)apparait (commentaire déjà survenu lors d'un échange avec M. Blanc). Il faudrait donc récupérer en local toutes les informations relatives à un parcours lors du scan d'un code afin de ne pas avoir besoin du réseau par la suite. **Mise à jour** : journal de travail, documentation et planification. | L'application client n'étant pas le point central du projet, je garde cela en tête et l'implémenterai éventuellement plus tard. |
+
 ## 23.11.2016
 
 | Heures        | Tâche          | Commentaire  |
