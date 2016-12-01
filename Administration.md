@@ -17,6 +17,9 @@ Tous les fichiers relatifs à la conception du projet ainsi qu'à l'administrati
 | Use Case détaillé | [Image Schéma Use Case](https://drive.google.com/open?id=0B4caKzHyu-yTOTJpR1dJMDVEdW8) | 29.09.2016 |
 
 ## Références & outils
+
+**Note :** MongoDB & Angular ne seront finalement pas utilisés !
+
 | Type | Lien | Visité le |
 | ------------- |-------------|-----------|
 | Django | [Website](https://www.djangoproject.com/) | 29.09.2016 |
@@ -25,11 +28,4 @@ Tous les fichiers relatifs à la conception du projet ainsi qu'à l'administrati
 | Angular | [Website](https://angularjs.org/) | 29.09.2016 |
 | DjangoxMongoDB| [This](http://staltz.com/djangoconfi-mongoengine/#/4) & [That](http://django-mongodb-engine.readthedocs.io/en/latest/tutorial.html) &  [This too](https://www.ibm.com/developerworks/library/os-django-mongo/)| 29.09.2016 |
 | REST Mastering| [Good REST](https://danpalmer.me/blog/your-api-is-not-restful) & [Maturity Levels](http://martinfowler.com/articles/richardsonMaturityModel.html) | 29.09.2016 |
-
-à ajouter
-http://blog.mongodb.org/post/87200945828/6-rules-of-thumb-for-mongodb-schema-design-part-1
-
-https://www.youtube.com/watch?v=0ws3oIyqieY
-
-https://docs.mongodb.com/manual/core/data-modeling-introduction/
 
