@@ -1,3 +1,15 @@
+## 08.01.2017
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 08:00-15:00 | Ajout d'un champ spécial pour la position d'une étape. Le champ contient une map sur laquelle il est possible de déplacer un marker pour choisir la position. Il est possible également de rentrer une adresse et une latitude ou longitude directe. Création d'une "overview" map affichant un marker pour chaque étape d'un parcours liés par une ligne (ligne peu utile). Changement du système de création des étapes, on ajoute une seule étape par page et on peut choisir de "Sauver et ajouter une autre". C'est moins brouillon que de tout avoir sur la même page. Je garderai cependant la page avec les formulaires dynamiques pour laisser le choix à l'utilisateur. | Les fonctionnalités de base de l'administration sont toutes implémentées et est utilisable e façon correcte. **Reste maintenant à solidifer le tout avec de la validation et à rendre plus agréable l'utilisation grâce à l'UI** |
+
+## 07.01.2017
+
+| Heures        | Tâche          | Commentaire  |
+| ------------- |-------------| -----|
+| 08:00-17:00 | Réarrangement du formulaire d'ajout d'un parcours. Ajout d'un formulaire inline (ajout multiple sur la même page) pour les parcours. Création d'un dashboard d'administration avec derniers parcours, stats et boutons d'actions. Création de la page d'overview d'un parcours (nom, description et ses étapes). Ajout d'un datetime picker pour les dates de validité d'un parcours. Mise à jour de la template de base, on peut maintenant avoir du js et css spécifique sur chaque template grâce à des blocs "styles" et "js". Ajout de la liste des étapes. Création des qrcodes pour chaque nouvelle étape. | Le formulaire multiple sur une seule page s'avérera plus tard ne pas être pratique. |
+
 ## 01.12.2016
 
 | Heures        | Tâche          | Commentaire  |
